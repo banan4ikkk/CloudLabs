@@ -134,6 +134,11 @@ State machine `ind-order-flow` в регионе eu-central-1: схема с с�
 
 ---
 
+## Приложение(слайды)
+[Step_Functions_presentation.pdf](https://github.com/user-attachments/files/35917647/Step_Functions_presentation.pdf)
+
+---
+
 ## Ответы на контрольные вопросы
 
 **Когда этот сервис использовать не стоит?**
