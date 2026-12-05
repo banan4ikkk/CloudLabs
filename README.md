@@ -62,7 +62,8 @@ flowchart TD
 | 100 000 заказов в месяц, по 4 перехода | 400 000 | (400 000 − 4000) × $0,000025 ≈ $9,90 |
 | 1 000 000 заказов в месяц, по 4 перехода | 4 000 000 | (4 000 000 − 4000) × $0,000025 ≈ $99,90 |
 
-![Pricing Calculator](screenshots/ind-pricing-calculator.png)
+<img width="1861" height="550" alt="image" src="https://github.com/user-attachments/assets/c8a9384f-cc3c-4ae2-a3cf-e69560044851" />
+
 Оценка в AWS Pricing Calculator для Step Functions (Standard workflows) в регионе Europe (Frankfurt) при 100 000 выполнений по 4 перехода.
 
 ### 5. Ограничения
@@ -90,25 +91,45 @@ flowchart TD
 Полная пошаговая инструкция, которую можно повторить: [hands_on.md](hands_on.md).
 
 Проверка доступности сервиса в регионе `eu-central-1`: консоль Step Functions открывается в регионе Europe (Frankfurt), и state machine успешно создаётся (скриншот ниже).
+<img width="1697" height="736" alt="image" src="https://github.com/user-attachments/assets/853dd201-d02e-4f8d-87f2-919198b0984d" />
 
-![State machine](screenshots/ind-state-machine.png)
+
+<img width="1555" height="740" alt="image" src="https://github.com/user-attachments/assets/a65cf838-602d-4b08-99e5-c0cf7ef17277" />
 State machine `ind-order-flow` в регионе eu-central-1: схема с состоянием `CheckOrder` и тремя путями (`NotifyManager`, `AutoApprove`, `RejectOrder`).
 
-![Крупный заказ](screenshots/ind-exec-large.png)
+<img width="1764" height="471" alt="image" src="https://github.com/user-attachments/assets/862f332d-5ce8-48cb-9a16-2b3ce2579caa" />
+
+<img width="1442" height="743" alt="image" src="https://github.com/user-attachments/assets/7dabb94b-d887-4002-852f-e7888d5a553f" />
+
+<img width="1450" height="732" alt="image" src="https://github.com/user-attachments/assets/f3368180-0c8e-4533-a554-929a1836d347" />
+
+
 Выполнение заказа `o-2` на сумму 1500: путь `CheckOrder` → `NotifyManager` → `WaitForReview` → `Approved`, статус Succeeded.
 
-![Письмо](screenshots/ind-email.png)
+<img width="1532" height="271" alt="image" src="https://github.com/user-attachments/assets/4aa9d18d-0413-4591-a8be-d8a59bbe382d" />
+
 Письмо менеджеру с темой `Order needs approval`, отправленное состоянием `NotifyManager` через тему SNS `ind-orders`.
 
-![Небольшой заказ](screenshots/ind-exec-small.png)
+<img width="1670" height="501" alt="image" src="https://github.com/user-attachments/assets/47278531-081c-44b6-83ad-d1bf59d5c0e2" />
+
+<img width="1413" height="740" alt="image" src="https://github.com/user-attachments/assets/0830e659-ae43-461c-8f3d-7755bef4596a" />
+
 Выполнение заказа `o-1` на сумму 250: путь `CheckOrder` → `AutoApprove`, статус Succeeded, письма нет.
 
 ### Проверка «что будет, если»
 
-![Неверные данные](screenshots/ind-exec-invalid.png)
+<img width="1445" height="746" alt="image" src="https://github.com/user-attachments/assets/06d70320-6c94-4655-a526-9f3c607c50b8" />
+
+<img width="1463" height="728" alt="image" src="https://github.com/user-attachments/assets/51fc7215-f63a-4d86-98d3-861ca301aaf7" />
+
+
 Выполнение заказа `o-3` без поля `amount`: статус Failed, путь `CheckOrder` → `RejectOrder`, ошибка `InvalidOrder` и пояснение из поля `Cause`.
 
-![Нехватка прав](screenshots/ind-exec-denied.png)
+<img width="1764" height="483" alt="image" src="https://github.com/user-attachments/assets/856f209b-855e-44bf-93dc-e56b73733d7b" />
+
+<img width="1471" height="734" alt="image" src="https://github.com/user-attachments/assets/8bf88833-fa96-4a6d-89ac-c8becd5513d7" />
+
+
 Выполнение заказа `o-6` на сумму 2000 после замены права `sns:Publish` на `sns:GetTopicAttributes`: состояние `NotifyManager` отмечено красным, в истории событий указана ошибка `_[впишите имя ошибки]_` с причиной «роль не имеет права на sns:Publish».
 
 ---
