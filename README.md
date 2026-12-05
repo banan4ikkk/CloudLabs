@@ -137,6 +137,16 @@ State machine `ind-order-flow` в регионе eu-central-1: схема с с�
 ## Приложение(слайды)
 [Step_Functions_presentation.pdf](https://github.com/user-attachments/files/35917647/Step_Functions_presentation.pdf)
 
+<img width="1271" height="721" alt="image" src="https://github.com/user-attachments/assets/56e57cdb-e219-4b78-af51-4ee151b4e0a1" />
+<img width="1278" height="718" alt="image" src="https://github.com/user-attachments/assets/941c0b70-7494-46d8-968f-2d290528551b" />
+<img width="1277" height="719" alt="image" src="https://github.com/user-attachments/assets/960621a5-6e41-4f6a-9d87-a0dc0c369407" />
+<img width="1280" height="721" alt="image" src="https://github.com/user-attachments/assets/36304a22-983c-4f02-a7ab-676076b1b04b" />
+<img width="1280" height="721" alt="image" src="https://github.com/user-attachments/assets/849447e4-9f5b-4b93-80d9-5071610ae32c" />
+<img width="1282" height="723" alt="image" src="https://github.com/user-attachments/assets/3900b89c-891d-493c-b016-c823e0a3268d" />
+<img width="1279" height="715" alt="image" src="https://github.com/user-attachments/assets/fc154c31-a699-4afd-9032-424698ff155c" />
+<img width="1276" height="719" alt="image" src="https://github.com/user-attachments/assets/6c14f402-b29b-4543-9f03-79de9eb52d1c" />
+<img width="1276" height="720" alt="image" src="https://github.com/user-attachments/assets/a2fcc28e-291c-4902-bdec-fe0833857666" />
+
 ---
 
 ## Ответы на контрольные вопросы
